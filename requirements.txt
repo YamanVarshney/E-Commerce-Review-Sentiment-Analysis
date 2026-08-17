@@ -1,0 +1,10 @@
+pandas
+numpy
+nltk
+scikit-learn
+joblib
+streamlit
+matplotlib
+wordcloud
+shap
+plotly

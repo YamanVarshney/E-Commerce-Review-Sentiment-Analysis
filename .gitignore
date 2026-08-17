@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Raw/large datasets
+data/Raw/
+*.ft.csv
+
+# ML models and generated features
+models/
+*.pkl
+*.joblib
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/

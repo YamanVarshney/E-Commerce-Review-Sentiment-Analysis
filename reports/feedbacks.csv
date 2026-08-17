@@ -1,0 +1,5 @@
+timestamp,product_review,delivery_review,pred_label_product,pred_confidence_product,pred_label_delivery,pred_confidence_delivery,fake_score_product,fake_score_delivery,feedback
+2026-07-11T15:12:42.880143,Delivery was super fast but the product quality feels cheap for the price.,,,,,,0.0,,
+2026-07-11T15:12:48.389393,,Delivery was super fast.,,,,,,0.0,
+2026-07-11T15:13:04.024621,,Delivery was  fast.,,,,,,0.0,
+2026-07-18T07:05:06.305944,Delivery was poor but the product quality feels cheap for the price.,,,,,,0.0,,
